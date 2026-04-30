@@ -1,0 +1,137 @@
+1.The Ai tool I use is ChatGPT.
+2.<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Me</title>
+
+  <style>
+    /* Reset default browser styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: #fffaf5;
+      color: #333;
+    }
+
+    /* Main container */
+    .about-container {
+      max-width: 1000px;
+      margin: 50px auto;
+      padding: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 40px;
+    }
+
+    /* Left content section */
+    .about-text {
+      flex: 1;
+    }
+
+    /* Name heading */
+    .about-text h1 {
+      font-size: 2.5rem;
+      color: #ff7a00; /* Orange theme */
+      margin-bottom: 15px;
+    }
+
+    /* Bio paragraph */
+    .about-text p {
+      line-height: 1.6;
+      margin-bottom: 20px;
+      color: #555;
+    }
+
+    /* Skills container */
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    /* Individual skill tag */
+    .skill-tag {
+      background-color: #ffe0c2;
+      color: #ff7a00;
+      padding: 8px 14px;
+      border-radius: 20px;
+      font-size: 0.9rem;
+      font-weight: bold;
+    }
+
+    /* Profile image container */
+    .about-image {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+    }
+
+    /* Profile image styling */
+    .about-image img {
+      width: 250px;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 5px solid #ff7a00;
+    }
+
+    /* Responsive design for mobile */
+    @media (max-width: 768px) {
+      .about-container {
+        flex-direction: column; /* Stack vertically */
+        text-align: center;
+      }
+
+      .skills {
+        justify-content: center; /* Center skill tags */
+      }
+
+      .about-image img {
+        width: 200px;
+        height: 200px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <section class="about-container">
+
+    <!-- Left side: text content -->
+    <div class="about-text">
+      <h1>Lorem Ipsum</h1>
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+        Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+        Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.
+      </p>
+
+      <!-- Skills section -->
+      <div class="skills">
+        <span class="skill-tag">Lorem</span>
+        <span class="skill-tag">Ipsum</span>
+        <span class="skill-tag">Dolor</span>
+        <span class="skill-tag">Sit</span>
+      </div>
+    </div>
+
+    <!-- Right side: profile image -->
+    <div class="about-image">
+      <img src="https://via.placeholder.com/300" alt="Profile Photo">
+    </div>
+
+  </section>
+
+</body>
+</html>
+3.There is about 2 prompts the HTML and CSS.
+4.The custome changes I made are making the paragraph and header, changing the font to FreeMono; Monospace, and change the boarder radius to 10px.
+5.What Ai taught me about HTML and CSS is to look trough your code and see if you can at lest fix it before asking the ai for help.
